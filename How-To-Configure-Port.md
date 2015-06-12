@@ -7,7 +7,7 @@ In a modular style app, the port number can be set as follows:
 	class WebServer < Angelo::Base
 
 	  get '/' do
-	    puts "You got me"
+	    "Hello world"
 	  end
 
 	end
